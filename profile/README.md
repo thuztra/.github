@@ -1,7 +1,7 @@
-Thuztra helps people learn quantitative finance and test their own trading ideas honestly.
+Thuztra makes a desktop app that backtests your trading strategies and checks them for overfitting.
 
-- **[Thuztra Learn](https://learn.thuztra.com)**: a quant finance course and membership. It teaches the mathematics, statistics and programming behind quant, from the beginning.
-- **[Thuztra desktop app](https://thuztra.com/?ref=github)**: backtests Python trading strategies on your own computer and checks each result for overfitting. Claude Code and Codex connect to it through MCP. Linux today. One membership covers the app and Learn.
+- **[Thuztra desktop app](https://thuztra.com/?ref=github)**: backtests Python trading strategies on your own computer and checks each result for overfitting. Claude Code and Codex connect to it through MCP. Linux today.
+- **[Thuztra Learn](https://learn.thuztra.com)**: membership also includes a quant finance course on the mathematics, statistics and programming behind each check.
 
 ## Open source
 
